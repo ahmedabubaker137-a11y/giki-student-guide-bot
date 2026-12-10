@@ -1,0 +1,14 @@
+# Secrets stay local. Never stage a real API key.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# GIKI publications remain with their original publisher.
+data/
+work/
+*.zip

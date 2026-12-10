@@ -1,0 +1,717 @@
+[
+  {
+    "url": "https://giki.edu.pk/wp-content/uploads/2023/10/GIK-Institute-Student-Handbook-2023-24-General-Rules-Policies-and-Disicpline.pdf",
+    "title": "Student Handbook 2023-24",
+    "scope": "undergraduate",
+    "edition": "2023-24",
+    "priority": "primary",
+    "topics": [
+      "probation",
+      "exams",
+      "registration",
+      "credit hours",
+      "hostels",
+      "discipline"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/academics/academic-setup/",
+    "title": "Academic Setup / Academic Policy",
+    "scope": "undergraduate",
+    "edition": "undated live page",
+    "priority": "primary",
+    "topics": [
+      "probation",
+      "credit hours",
+      "exams",
+      "withdrawal"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/academics/academic-calendar/",
+    "title": "Academic Calendar landing page",
+    "scope": "general",
+    "edition": "live page",
+    "priority": "primary",
+    "topics": [
+      "calendar"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/wp-content/uploads/2026/08/Academic-Calendar-2026-2027.pdf",
+    "title": "Academic Calendar 2026-2027",
+    "scope": "general",
+    "edition": "2026-27",
+    "priority": "primary",
+    "topics": [
+      "calendar"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/wp-content/uploads/2026/12/UG-Prospectus-2026.pdf",
+    "title": "Undergraduate Prospectus 2026",
+    "scope": "undergraduate",
+    "edition": "2026; cover pending verification",
+    "priority": "primary",
+    "topics": [
+      "curriculum",
+      "degree requirements",
+      "academic policy"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/prospectus",
+    "title": "Current Undergraduate Prospectus link",
+    "scope": "undergraduate",
+    "edition": "verify document cover",
+    "priority": "primary",
+    "topics": [
+      "curriculum",
+      "degree requirements",
+      "programs"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/wp-content/uploads/2026/01/Undergraduate-Prospectus-2025.pdf",
+    "title": "Undergraduate Prospectus 2025",
+    "scope": "undergraduate",
+    "edition": "2025",
+    "priority": "supporting",
+    "topics": [
+      "curriculum",
+      "degree requirements",
+      "programs"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/wp-content/uploads/2024/10/UG-Prospectus-2024.pdf",
+    "title": "Undergraduate Prospectus 2024",
+    "scope": "undergraduate",
+    "edition": "2024",
+    "priority": "supporting",
+    "topics": [
+      "curriculum",
+      "exams",
+      "repeat course"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/wp-content/uploads/2023/11/GraduateProspectus2024.pdf",
+    "title": "Graduate Prospectus 2024",
+    "scope": "graduate",
+    "edition": "2024",
+    "priority": "primary",
+    "topics": [
+      "graduate regulations",
+      "programs",
+      "degree requirements"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/wp-content/uploads/2024/03/FES-Advisory-handbook_StudentCopy.pdf",
+    "title": "FES Student Advisory Handbook",
+    "scope": "FES only",
+    "edition": "2024 upload; verify cover",
+    "priority": "supporting",
+    "topics": [
+      "advising",
+      "registration",
+      "curriculum"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/academics/office-of-admission-examination/",
+    "title": "Office of Admission and Examination",
+    "scope": "general",
+    "edition": "undated live page",
+    "priority": "primary",
+    "topics": [
+      "rechecking",
+      "transcripts",
+      "contacts"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/academics/student-affairs/",
+    "title": "Student Affairs",
+    "scope": "general",
+    "edition": "undated live page",
+    "priority": "primary",
+    "topics": [
+      "hostels",
+      "counselling",
+      "discipline",
+      "societies"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/department-of-student-affairs/",
+    "title": "Department of Student Affairs",
+    "scope": "general",
+    "edition": "undated live page",
+    "priority": "supporting",
+    "topics": [
+      "student support"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/library/",
+    "title": "Library",
+    "scope": "general",
+    "edition": "undated live page",
+    "priority": "supporting",
+    "topics": [
+      "library",
+      "borrowing"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/fee/",
+    "title": "Fee Portal",
+    "scope": "general",
+    "edition": "live page",
+    "priority": "supporting",
+    "topics": [
+      "fees"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/admissions/admissions-undergraduates/ugrad-fees-and-expenses/",
+    "title": "Undergraduate Fees and Expenses",
+    "scope": "undergraduate",
+    "edition": "live admissions page",
+    "priority": "primary",
+    "topics": [
+      "fees",
+      "refunds"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/admissions/admissions-undergraduates/scholarships-fa/",
+    "title": "Scholarships and Financial Assistance",
+    "scope": "undergraduate",
+    "edition": "live admissions page",
+    "priority": "primary",
+    "topics": [
+      "scholarships",
+      "financial aid"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/admissions/admissions-undergraduates/faqs/",
+    "title": "Undergraduate Admissions FAQs",
+    "scope": "undergraduate",
+    "edition": "live admissions page",
+    "priority": "supporting",
+    "topics": [
+      "admissions",
+      "eligibility",
+      "hostels"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/admissions/admissions-undergraduates/eligibility-criteria/",
+    "title": "Undergraduate Eligibility Criteria",
+    "scope": "undergraduate",
+    "edition": "live admissions page",
+    "priority": "supporting",
+    "topics": [
+      "admissions",
+      "eligibility"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/admissions/admissions-undergraduates/admission-selection/",
+    "title": "Admission Selection and Readmission",
+    "scope": "undergraduate",
+    "edition": "undated live page",
+    "priority": "supporting",
+    "topics": [
+      "readmission",
+      "admissions"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/admissions/admissions-graduate/",
+    "title": "Graduate Admissions",
+    "scope": "graduate",
+    "edition": "live admissions page",
+    "priority": "supporting",
+    "topics": [
+      "graduate admissions"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/admissions/admissions-graduate/grad-aid-scholarships/",
+    "title": "Graduate Scholarships",
+    "scope": "graduate",
+    "edition": "live admissions page",
+    "priority": "supporting",
+    "topics": [
+      "graduate scholarships"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/order-a-transcript/",
+    "title": "Order a Transcript",
+    "scope": "general",
+    "edition": "live page",
+    "priority": "primary",
+    "topics": [
+      "transcripts",
+      "documents"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/student-clearance/",
+    "title": "Student Clearance",
+    "scope": "general",
+    "edition": "live page",
+    "priority": "primary",
+    "topics": [
+      "clearance",
+      "forms"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/internship/",
+    "title": "Internships",
+    "scope": "undergraduate",
+    "edition": "live page",
+    "priority": "primary",
+    "topics": [
+      "internships"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/transport-giki/",
+    "title": "Transport",
+    "scope": "general",
+    "edition": "live page",
+    "priority": "supporting",
+    "topics": [
+      "transport"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/contact-us/",
+    "title": "Contact Directory",
+    "scope": "general",
+    "edition": "live page",
+    "priority": "primary",
+    "topics": [
+      "contacts",
+      "referrals"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/it/",
+    "title": "IT Services",
+    "scope": "general",
+    "edition": "live page",
+    "priority": "supporting",
+    "topics": [
+      "IT",
+      "helpdesk"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/quick-links/",
+    "title": "Quick Links",
+    "scope": "general",
+    "edition": "live page",
+    "priority": "supporting",
+    "topics": [
+      "forms",
+      "services"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/quick-links/documents-and-forms/",
+    "title": "Documents and Forms",
+    "scope": "general",
+    "edition": "live page",
+    "priority": "supporting",
+    "topics": [
+      "forms"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/campus-life/",
+    "title": "Campus Life",
+    "scope": "general",
+    "edition": "live page",
+    "priority": "supporting",
+    "topics": [
+      "hostels",
+      "sports",
+      "societies"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/sdg-16-peace-justice-and-strong-institution/",
+    "title": "Integrity, Harassment and Complaints Policies",
+    "scope": "general",
+    "edition": "live page; mixed policy editions",
+    "priority": "supporting",
+    "topics": [
+      "harassment",
+      "plagiarism",
+      "complaints",
+      "discipline"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/2026/08/24/joining-instructions/",
+    "title": "Joining Instructions 2026",
+    "scope": "undergraduate",
+    "edition": "2026-08-24",
+    "priority": "supporting",
+    "topics": [
+      "freshmen",
+      "joining"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/programs/",
+    "title": "Programs Directory",
+    "scope": "general",
+    "edition": "live page",
+    "priority": "supporting",
+    "topics": [
+      "programs"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/fcse/",
+    "title": "Computer Science and Engineering",
+    "scope": "FCSE only",
+    "edition": "live faculty page",
+    "priority": "supporting",
+    "topics": [
+      "curriculum",
+      "degree requirements"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/fes/",
+    "title": "Engineering Sciences",
+    "scope": "FES only",
+    "edition": "live faculty page",
+    "priority": "supporting",
+    "topics": [
+      "curriculum",
+      "degree requirements"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/fme/",
+    "title": "Mechanical Engineering",
+    "scope": "FME only",
+    "edition": "live faculty page",
+    "priority": "supporting",
+    "topics": [
+      "curriculum",
+      "degree requirements"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/fmce/",
+    "title": "Materials and Chemical Engineering",
+    "scope": "FMCE only",
+    "edition": "live faculty page",
+    "priority": "supporting",
+    "topics": [
+      "curriculum",
+      "degree requirements"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/dce/",
+    "title": "Civil Engineering",
+    "scope": "DCE only",
+    "edition": "live faculty page",
+    "priority": "supporting",
+    "topics": [
+      "curriculum",
+      "degree requirements"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/mgs/",
+    "title": "Management Sciences",
+    "scope": "MGS only",
+    "edition": "live faculty page",
+    "priority": "supporting",
+    "topics": [
+      "curriculum",
+      "degree requirements"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/wp-content/uploads/2022/09/GIK-Institute-Student-Handbook-2022-23-General-Rules-Policies-and-Disicpline-complete.pdf",
+    "title": "Student Handbook 2022-23 (archive)",
+    "scope": "undergraduate",
+    "edition": "2022-23",
+    "priority": "archive",
+    "topics": [
+      "historical rules"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/wp-content/uploads/2021/11/Student-Handbook-2021-22.pdf",
+    "title": "Student Handbook 2021-22 (archive)",
+    "scope": "undergraduate",
+    "edition": "2021-22",
+    "priority": "archive",
+    "topics": [
+      "historical rules"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/mgs/mgs-undergraduate/",
+    "title": "Management Sciences Undergraduate Curriculum",
+    "scope": "MGS only",
+    "edition": "live page; verify applicable cohort",
+    "priority": "supporting",
+    "topics": [
+      "curriculum",
+      "forms"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/fme/fme-undergraduate/",
+    "title": "Mechanical Engineering Undergraduate Curriculum",
+    "scope": "FME only",
+    "edition": "live page; verify applicable cohort",
+    "priority": "supporting",
+    "topics": [
+      "curriculum",
+      "forms"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/fee/fee-undergraduate/fee-degree-requirements/",
+    "title": "Electrical Engineering Degree Requirements",
+    "scope": "EE only",
+    "edition": "live page; verify applicable cohort",
+    "priority": "supporting",
+    "topics": [
+      "curriculum",
+      "forms"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/fbs/fes-undergraduate/",
+    "title": "Engineering Sciences Undergraduate Curriculum",
+    "scope": "FES only",
+    "edition": "live page; verify applicable cohort",
+    "priority": "supporting",
+    "topics": [
+      "curriculum",
+      "forms"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/dce/curriculum-careers/",
+    "title": "Civil Engineering Curriculum",
+    "scope": "DCE only",
+    "edition": "live page; verify applicable cohort",
+    "priority": "supporting",
+    "topics": [
+      "curriculum",
+      "forms"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/wp-content/uploads/2023/02/Rechecking-Retotalling-Form-3-3.pdf",
+    "title": "Rechecking and Re-totaling Form Exam-0014",
+    "scope": "general",
+    "edition": "live page; verify applicable cohort",
+    "priority": "supporting",
+    "topics": [
+      "curriculum",
+      "forms"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/fcse/fcs-undergraduate/",
+    "title": "FCSE Undergraduate Programs",
+    "scope": "FCSE only",
+    "edition": "live page; dated forms retain their edition",
+    "priority": "supporting",
+    "topics": [
+      "student services",
+      "curriculum",
+      "forms"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/fcse/fcs-undergraduate/bs-ai/",
+    "title": "BS Artificial Intelligence",
+    "scope": "FCSE only",
+    "edition": "live page; dated forms retain their edition",
+    "priority": "supporting",
+    "topics": [
+      "student services",
+      "curriculum",
+      "forms"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/fcse/fcs-undergraduate/bs-ce/",
+    "title": "BS Computer Engineering",
+    "scope": "FCSE only",
+    "edition": "live page; dated forms retain their edition",
+    "priority": "supporting",
+    "topics": [
+      "student services",
+      "curriculum",
+      "forms"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/bs-se/",
+    "title": "BS Software Engineering",
+    "scope": "FCSE only",
+    "edition": "live page; dated forms retain their edition",
+    "priority": "supporting",
+    "topics": [
+      "student services",
+      "curriculum",
+      "forms"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/fee/fee-undergraduate/",
+    "title": "Electrical Engineering Curriculum",
+    "scope": "EE only",
+    "edition": "live page; dated forms retain their edition",
+    "priority": "supporting",
+    "topics": [
+      "student services",
+      "curriculum",
+      "forms"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/fmce/dmse/dmse-undergraduate/",
+    "title": "Materials Engineering Curriculum",
+    "scope": "FMCE only",
+    "edition": "live page; dated forms retain their edition",
+    "priority": "supporting",
+    "topics": [
+      "student services",
+      "curriculum",
+      "forms"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/fmce/dche/undergraduate-course-lists/",
+    "title": "Chemical Engineering Course Lists",
+    "scope": "FMCE only",
+    "edition": "live page; dated forms retain their edition",
+    "priority": "supporting",
+    "topics": [
+      "student services",
+      "curriculum",
+      "forms"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/dce/undergraduate-curriculum/",
+    "title": "Civil Engineering Curriculum",
+    "scope": "DCE only",
+    "edition": "live page; dated forms retain their edition",
+    "priority": "supporting",
+    "topics": [
+      "student services",
+      "curriculum",
+      "forms"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/campus-life/buildings/",
+    "title": "Hostels and Campus Facilities",
+    "scope": "general",
+    "edition": "live page; dated forms retain their edition",
+    "priority": "supporting",
+    "topics": [
+      "student services",
+      "curriculum",
+      "forms"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/campus-life/sports/",
+    "title": "Sports",
+    "scope": "general",
+    "edition": "live page; dated forms retain their edition",
+    "priority": "supporting",
+    "topics": [
+      "student services",
+      "curriculum",
+      "forms"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/societies-and-teams/",
+    "title": "Student Societies and Teams",
+    "scope": "general",
+    "edition": "live page; dated forms retain their edition",
+    "priority": "supporting",
+    "topics": [
+      "student services",
+      "curriculum",
+      "forms"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/sdg-3-good-health-and-well-being/",
+    "title": "Health and Wellbeing Support",
+    "scope": "general",
+    "edition": "live page; dated forms retain their edition",
+    "priority": "supporting",
+    "topics": [
+      "student services",
+      "curriculum",
+      "forms"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/admissions/admissions-graduate/how-to-apply/",
+    "title": "Graduate Application Procedure",
+    "scope": "graduate",
+    "edition": "live page; dated forms retain their edition",
+    "priority": "supporting",
+    "topics": [
+      "student services",
+      "curriculum",
+      "forms"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/admissions/admissions-graduate/faqs/",
+    "title": "Graduate Admissions FAQs",
+    "scope": "graduate",
+    "edition": "live page; dated forms retain their edition",
+    "priority": "supporting",
+    "topics": [
+      "student services",
+      "curriculum",
+      "forms"
+    ]
+  },
+  {
+    "url": "https://giki.edu.pk/wp-content/uploads/2026/09/Transcript-Request-Form-New-04-08-2026.pdf",
+    "title": "Transcript Request Form August 2026",
+    "scope": "general",
+    "edition": "live page; dated forms retain their edition",
+    "priority": "supporting",
+    "topics": [
+      "student services",
+      "curriculum",
+      "forms"
+    ]
+  }
+]

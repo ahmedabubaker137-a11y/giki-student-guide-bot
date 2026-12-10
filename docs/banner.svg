@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+<title id="title">GIKI Student Guide</title><desc id="desc">Ask clearly. Find the rule. Follow the source.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#142f40"/></linearGradient><linearGradient id="line"><stop stop-color="#4adeb6"/><stop offset="1" stop-color="#c7a65d"/></linearGradient></defs>
+<rect width="1280" height="360" rx="24" fill="url(#bg)"/>
+<path d="M850 0V360M950 0V360M1050 0V360M1150 0V360M750 80H1280M750 180H1280M750 280H1280" stroke="#fff" stroke-opacity=".035"/>
+<circle cx="1090" cy="180" r="112" fill="none" stroke="#4adeb6" stroke-opacity=".12" stroke-width="2"/>
+<circle cx="1090" cy="180" r="80" fill="#1b3b47"/>
+<path d="M1048 145Q1068 137 1090 148Q1112 137 1132 145V210Q1112 202 1090 213Q1068 202 1048 210ZM1090 148V213" fill="none" stroke="#7be4c4" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="1165" cy="105" r="22" fill="#c7a65d"/><path d="m1156 105 6 6 12-13" stroke="#101827" stroke-width="3" fill="none"/>
+<rect x="64" y="56" width="189" height="30" rx="15" fill="#4adeb6" fill-opacity=".12"/>
+<text x="82" y="77" fill="#7be4c4" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">STUDENT BUILT • OPEN</text>
+<text x="64" y="160" fill="#f4f6f8" font-family="Arial,sans-serif" font-size="57" font-weight="700">GIKI Student Guide</text>
+<text x="67" y="207" fill="#a8bac8" font-family="Arial,sans-serif" font-size="23">Ask clearly. Find the rule. Follow the source.</text>
+<rect x="66" y="251" width="616" height="2" fill="url(#line)"/>
+<text x="67" y="294" fill="#9dafbc" font-family="Arial,sans-serif" font-size="15" letter-spacing="1">OFFICIAL SOURCES  /  PAGE CITATIONS  /  GEMINI</text>
+</svg>
