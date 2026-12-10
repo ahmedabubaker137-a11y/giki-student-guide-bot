@@ -17,7 +17,7 @@
 
 Finding an academic rule should not mean searching through hundreds of pages or relying on a screenshot in a group chat. This project collects public GIKI material, preserves its provenance, and helps students ask a question in ordinary English or Roman Urdu.
 
-It is an **independent student project**, with a working terminal chatbot and a reusable retrieval layer. It is ready to serve as the foundation for a web, WhatsApp or Discord interface; those integrations are not included yet.
+It is an **independent student project**, with a working localhost browser chat, terminal chatbot and reusable retrieval layer. Messaging integrations are not included yet.
 
 ## What you can ask
 
@@ -72,6 +72,16 @@ python scripts/audit_library.py
 ```
 
 The collector checks `robots.txt`, waits between requests, downloads bounded public sources and extracts text. Some links may fail or contain images rather than readable text; inspect `docs/coverage.md` and `sources/manifest.csv` after collection. Full documents remain local in `data/`.
+
+### Open the browser UI
+
+After setting `GEMINI_API_KEY` as described below, run:
+
+```bash
+python local_web.py
+```
+
+Open **http://localhost:8765**. The responsive UI includes suggested questions, undergraduate/graduate selection, clickable citations, a source library and a new-conversation control. The server binds only to this computer. The API key stays in the server environment. Use `--port 8766` to choose another port.
 
 ### Try it without a key
 
@@ -143,6 +153,8 @@ flowchart LR
 ```text
 giki-student-guide-bot/
 ├── bot.py                    # Retrieval + terminal chatbot
+├── local_web.py              # Local browser server
+├── web/                      # Responsive HTML/CSS/JS interface
 ├── scripts/
 │   ├── collect_sources.py    # Polite, bounded source collection
 │   └── audit_library.py      # Scope labels + coverage report
@@ -171,7 +183,8 @@ Citation validation checks that an ID exists; it does **not** prove that every g
 - [x] Edition and program separation, documented policy conflicts
 - [ ] Human-reviewed question/answer evaluation set
 - [ ] OCR for image-only notices and forms
-- [ ] Web or messaging interface with server-side secrets and rate limiting
+- [x] Local browser interface with server-side secrets
+- [ ] Production hosting or messaging integrations with rate limiting
 - [ ] Verified cohort-specific notices and a reviewed refresh workflow
 
 ## Contributing

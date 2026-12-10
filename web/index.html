@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101916"><title>GIKI Guide · Student companion</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body>
+<aside class="sidebar">
+  <a class="brand" href="/" aria-label="GIKI Guide home"><span class="brandmark">g<span>·</span></span><span>GIKI <b>Guide</b><small>YOUR CAMPUS COMPANION</small></span></a>
+  <button class="newchat" id="newChat"><span>＋</span> New conversation</button>
+  <div class="navlabel">EXPLORE A TOPIC</div>
+  <nav aria-label="Topics"><button data-question="What happens after double probation, and does summer count?"><span>◈</span> Academic standing</button><button data-question="How many credit hours can I register for on probation?"><span>▦</span> Courses & credit hours</button><button data-question="What attendance is required to sit the final examination?"><span>▤</span> Exams & attendance</button><button data-question="How do I apply for a scholarship or financial assistance?"><span>◇</span> Fees & scholarships</button><button data-question="Where can I get help with hostel accommodation?"><span>⌂</span> Life on campus</button></nav>
+  <div class="library-card"><div class="library-icon">▧</div><strong>The answers have a source.</strong><p>Handbooks, academic policies and campus resources, in one place.</p><button id="browseLibrary">Browse source library </button></div>
+  <div class="sidebar-bottom"><span class="avatar">G</span><div>Built for GIKI students<small>Independent student project</small></div></div>
+</aside>
+<div class="workspace">
+  <header class="topbar"><div class="breadcrumb">Student guide <span>/</span> <strong>Ask a question</strong></div><div class="top-actions"><span class="local-badge"><i></i> Running locally</span><button class="mobile-tool" id="mobileNewChat" aria-label="New conversation">New chat</button><button class="mobile-tool" id="mobileLibrary">Sources</button><a href="https://github.com/ahmedabubaker137-a11y/giki-student-guide-bot" target="_blank" rel="noreferrer" class="github-link">GitHub</a></div></header>
+  <main id="main">
+    <section class="welcome" id="welcome">
+      <div class="eyebrow"><span class="spark">✳</span> LESS SEARCHING. MORE CLARITY.</div>
+      <h1>Your questions.<br><span>A little more clarity.</span></h1>
+      <p class="intro">From probation to your next semester.<br>Find your way through GIKI, one question at a time.</p>
+      <div class="prompt-grid">
+        <button data-question="What happens after double probation, and does summer count?"><span class="card-icon mint">◈</span><strong>Let’s talk probation</strong><span>Understand your academic standing</span><b>+</b></button>
+        <button data-question="How many credit hours can I take in a semester, including on probation?"><span class="card-icon gold">▦</span><strong>Plan your semester</strong><span>Credit hours, course loads & exceptions</span><b>+</b></button>
+        <button data-question="What are the attendance and final examination rules?"><span class="card-icon blue">▤</span><strong>Before the next exam</strong><span>Attendance, exams & grading policies</span><b>+</b></button>
+        <button data-question="How do I request an official transcript?"><span class="card-icon purple">▧</span><strong>Get things done</strong><span>Transcripts, forms & the right office</span><b>+</b></button>
+      </div>
+      <div class="evidence-strip"><span><b id="sourceCount">64</b> official sources</span><span><b id="pdfCount">12</b> source PDFs</span><span>Linked page citations</span></div>
+    </section>
+    <section class="messages hidden" id="messages" aria-live="polite" aria-label="Conversation"></section>
+  </main>
+  <div class="composer-wrap"><form id="chatForm" class="composer"><label class="sr-only" for="question">Your question</label><textarea id="question" placeholder="Ask anything about GIKI…" maxlength="3000" rows="1"></textarea><div class="composer-bottom"><div class="composer-options"><label for="scope" class="sr-only">Program level</label><select id="scope"><option value="undergraduate">Undergraduate</option><option value="graduate">Graduate</option></select><span class="language-note">English or Roman Urdu</span></div><button type="submit" class="send" id="sendButton" aria-label="Send question">Send </button></div></form><p class="footnote">Answers include official sources. For personal academic decisions, confirm with your adviser or Examinations.</p></div>
+</div>
+<dialog id="libraryDialog"><div class="dialog-header"><div><span class="eyebrow">THE SOURCE LIBRARY</span><h2>Go straight to the source.</h2></div><button id="closeLibrary" aria-label="Close library">×</button></div><p class="dialog-intro">Public GIKI documents and pages collected for this guide. Editions and current notices may differ.</p><div id="libraryList"></div></dialog>
+<div id="toast" class="toast hidden" role="status"></div>
+</body></html>
+

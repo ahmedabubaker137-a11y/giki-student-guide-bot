@@ -21,3 +21,7 @@ The supplied key authenticated successfully with the models endpoint. A short Ge
 A live Gemini 3.8 Flash answer about repeated probation cited the handbook, prospectuses, academic policy and Exams office. It preserved the warning/removal distinction and excluded summer. The model used grouped IDs such as `[S2, S3]`; validation now normalizes and validates that format. This is a smoke check, not a measured accuracy benchmark. The project's billing tier was not inspected or changed.
 
 Before student-facing deployment, run a reviewed evaluation set covering cohort curricula, exact threshold boundaries, conflicting deadlines and unsupported questions. A valid source ID alone does not prove that the generated claim is correct.
+
+## Local browser UI
+
+The localhost homepage and status endpoint returned HTTP 200. A real browser interaction asked about repeated probation and received a Gemini 3.8 Flash answer with working citation links. The source-library dialog loaded the 64 downloaded source references. Desktop/narrow layouts include a message composer; narrow layouts retain new-chat and source-library controls. The suite now has 13 passing tests, including same-origin restrictions, private-file exclusion, API response shape, scope validation and key non-disclosure. JavaScript syntax and Python compilation passed.
