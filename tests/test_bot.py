@@ -64,8 +64,18 @@ class GeminiTests(unittest.TestCase):
                 raise urllib.error.HTTPError(req.full_url,503,"Busy",{},None)
             return io.BytesIO(json.dumps({"candidates":[{"content":{"parts":[{"text":"Answer [S1]"}]}}]}).encode())
         result=bot.generate("test",self.results,transport=transport)
-        self.assertEqual(result["model"],"gemini-3.8-flash")
-        self.assertEqual(models,["gemini-4-hydrogen","gemini-3.8-flash"])
+        self.assertEqual(result["model"],"gemini-3.5-flash-lite")
+        self.assertEqual(models,["gemini-4-hydrogen","gemini-3.5-flash-lite"])
+
+    def test_fast_mode_does_not_escalate_to_larger_models(self):
+        calls=[]
+        def transport(req, **kwargs):
+            calls.append(req)
+            raise urllib.error.HTTPError(req.full_url,503,"Busy",{},None)
+        with patch.dict(os.environ,{"GEMINI_MODEL":"gemini-3.5-flash-lite"}):
+            with self.assertRaisesRegex(RuntimeError,"temporarily unavailable"):
+                bot.generate("test",self.results,transport=transport)
+        self.assertEqual(len(calls),1)
 
     def test_quota_error_does_not_spend_more_requests(self):
         calls=[]

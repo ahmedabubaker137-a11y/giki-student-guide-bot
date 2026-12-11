@@ -2,7 +2,7 @@
 
 <p align="center">
   <img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img alt="Gemini powered" src="https://img.shields.io/badge/AI-Gemini_4_Hydrogen-78DCC2?style=flat-square" />
+  <img alt="Gemini powered" src="https://img.shields.io/badge/AI-Gemini_3.5_Flash--Lite-78DCC2?style=flat-square" />
   <img alt="Source grounded" src="https://img.shields.io/badge/Answers-Source_grounded-C7A65D?style=flat-square" />
   <img alt="License MIT" src="https://img.shields.io/badge/Code-MIT-blue?style=flat-square" />
 </p>
@@ -98,14 +98,14 @@ Create a key in [Google AI Studio](https://aistudio.google.com/api-keys), then s
 ```powershell
 # Windows PowerShell — replace the placeholder locally
 $env:GEMINI_API_KEY = "your_key_here"
-$env:GEMINI_MODEL = "gemini-4-hydrogen"
+$env:GEMINI_MODEL = "gemini-3.5-flash-lite"
 python bot.py "Probation mein kitne credit hours allowed hain?"
 ```
 
 ```bash
 # macOS / Linux
 export GEMINI_API_KEY="your_key_here"
-export GEMINI_MODEL="gemini-4-hydrogen"
+export GEMINI_MODEL="gemini-3.5-flash-lite"
 python bot.py "What happens after double probation?"
 ```
 
@@ -113,9 +113,9 @@ Run `python bot.py` for interactive terminal Q&A. Each question is independent; 
 
 ## Model choice and free usage
 
-**Gemini 4 Hydrogen** is the default. Google's current [model guide](https://aistudio.google.com/docs/choosing-a-model) lists free API access and recommends it for interactive applications; the [pricing page](https://aistudio.google.com/docs/pricing#gemini-4-hydrogen) lists free input/output on the Free tier. Availability was checked on **11 December 2026**.
+**Gemini 3.5 Flash-Lite** is the default, with minimal thinking and a 1,600-token output limit. Google describes it as a low-latency model for high-throughput use; its [model page](https://aistudio.google.com/docs/models/gemini-3.5-flash-lite) lists free API input/output at the **11 December 2026** snapshot.
 
-If the model is missing or temporarily overloaded, the client tries `gemini-3.8-flash`, then `gemini-3.5-flash-lite`, both listed as free-tier options at that snapshot. It stops on quota errors instead of cascading more requests. No paid model or Google Search grounding tool is enabled.
+Fast mode makes one model request, with a 30-second network timeout, and never falls back to larger models. An explicitly selected larger model can fall back to Flash-Lite. Quota errors stop immediately. No Google Search grounding tool is enabled.
 
 Free-tier quotas vary by project and may change. This code cannot enforce your account’s billing tier: select the Free tier in AI Studio if you require zero API charges. Free-tier submissions can be used by Google to improve its products; ask about public rules and keep personal documents out of prompts. See [pricing](https://aistudio.google.com/docs/pricing) and [rate limits](https://aistudio.google.com/docs/rate-limits).
 

@@ -20,7 +20,7 @@ function renderAnswer(container, data) {
     for (const source of data.sources) { const a = link(source.url, '', 'source-card'); a.append(element('span','source-num', source.id)); const desc = element('span','',source.title); desc.append(element('small','',source.edition || 'Official GIKI source')); a.append(desc); grid.append(a); }
     container.append(grid);
   }
-  container.append(element('div', 'model-note', `${data.model || 'GIKI Guide'} · Based on collected official sources`));
+  container.append(element('div', 'model-note', `${data.model || 'GIKI Guide'} · ${data.sources.length ? 'Based on collected official sources' : 'Ready to help'}`));
 }
 async function send(question) {
   question = question.trim(); if (!question || busy) return;

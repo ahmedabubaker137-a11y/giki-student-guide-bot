@@ -12,7 +12,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-FREE_MODELS = ("gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.5-flash-lite")
+FREE_MODELS = ("gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-4-hydrogen")
 STOP = set("a an the is are was were can i my me of to for in on it this that what how do does with and or be at from will if have has about get as students student giki please".split())
 ALIASES = {
     "prob": "probation sgpa academic standing", "probation": "sgpa academic standing",
@@ -163,6 +163,15 @@ def validate_citations(answer, count):
     normalized = re.sub(r"\[(S\d+(?:\s*,\s*S\d+)*)\]", lambda m: " ".join(f"[S{x}]" for x in re.findall(r"S(\d+)", m.group(1))), answer)
     return normalized, cited
 
+def social_reply(question):
+    normalized = re.sub(r"[^\w\s]", "", question.casefold()).strip()
+    normalized = re.sub(r"\s+", " ", normalized)
+    if normalized in {"hi", "hey", "hello", "heyy", "hey bro", "hey broo", "hi bro", "hello bro", "yo", "salam", "salaam", "aoa", "assalamualaikum", "assalam o alaikum"}:
+        return {"answer": "Hey! I’m your GIKI Guide. Ask me about probation, credit hours, exams, registration, scholarships or campus life. You can ask in English or Roman Urdu. What would you like help with?", "model": "Local welcome", "sources": []}
+    if normalized in {"thanks", "thank you", "thanks bro", "shukriya"}:
+        return {"answer": "You’re welcome! What else would you like to know about GIKI?", "model": "Local reply", "sources": []}
+    return None
+
 def generate(question, results, scope="undergraduate", transport=None):
     key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not key or key.startswith("your_"):
@@ -170,16 +179,17 @@ def generate(question, results, scope="undergraduate", transport=None):
     chosen = os.environ.get("GEMINI_MODEL", FREE_MODELS[0])
     if chosen not in FREE_MODELS:
         raise RuntimeError("GEMINI_MODEL must be an explicitly supported free-tier model: " + ", ".join(FREE_MODELS))
-    candidates = [chosen] + [m for m in FREE_MODELS if m != chosen]
+    # Keep fast mode fast: never escalate a Flash-Lite request to larger models.
+    candidates = [chosen] if chosen == FREE_MODELS[0] else [chosen, FREE_MODELS[0]]
     errors = []
     for model in candidates:
         body = {"systemInstruction": {"parts": [{"text": SYSTEM}]},
                 "contents": [{"role": "user", "parts": [{"text": prompt(question, results, scope)}]}],
-                "generationConfig": {"maxOutputTokens": 2500, "thinkingConfig": {"thinkingLevel": "low"}}}
+                "generationConfig": {"maxOutputTokens": 1600, "thinkingConfig": {"thinkingLevel": "minimal" if model == "gemini-3.5-flash-lite" else "low"}}}
         req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                                      data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": key})
         try:
-            with (transport or urllib.request.urlopen)(req, timeout=60) as res:
+            with (transport or urllib.request.urlopen)(req, timeout=30) as res:
                 payload = json.load(res)
             parts = [p.get("text", "") for c in payload.get("candidates", []) for p in c.get("content", {}).get("parts", []) if not p.get("thought")]
             answer = "\n".join(parts).strip()
@@ -217,7 +227,10 @@ def main():
         if len(question) > 3000:
             raise RuntimeError("Please keep the question under 3,000 characters.")
         results = library.search(question)
-        if not results:
+        social = social_reply(question)
+        if social:
+            output = social
+        elif not results:
             output = {"answer": "I could not verify that in the collected official sources. Please ask the relevant GIKI office.", "sources": []}
         elif args.search:
             output = {"mode": "offline source search", "results": results}

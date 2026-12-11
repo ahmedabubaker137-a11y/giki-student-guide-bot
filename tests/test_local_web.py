@@ -63,5 +63,14 @@ class LocalWebTests(unittest.TestCase):
             self.request('/api/chat',{'question':'test','scope':'unknown'})
         self.assertEqual(error.exception.code,400)
 
+    def test_greeting_works_without_an_api_call(self):
+        with patch.object(local_web.bot,'generate') as generate:
+            with self.request('/api/chat',{'question':'hey!'}) as res:
+                result=json.load(res)
+                self.assertEqual(result['model'],'Local welcome')
+                self.assertIn('Hey!',result['answer'])
+                self.assertEqual(result['sources'],[])
+            generate.assert_not_called()
+
 if __name__=='__main__':
     unittest.main()

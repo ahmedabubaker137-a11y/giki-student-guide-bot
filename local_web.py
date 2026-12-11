@@ -83,6 +83,9 @@ def create_server(port=8765):
             if not capacity.acquire(blocking=False):
                 return self.reply(429, {"error": "Two questions are already running. Please try again shortly."})
             try:
+                social = bot.social_reply(question.strip())
+                if social:
+                    return self.reply(200, social)
                 hits = libraries[scope].search(question.strip())
                 if not hits:
                     return self.reply(200, {"answer": "I could not verify that in the collected official sources. Please ask the relevant GIKI office.", "sources": [], "model": "Source search"})

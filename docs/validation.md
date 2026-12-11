@@ -25,3 +25,7 @@ Before student-facing deployment, run a reviewed evaluation set covering cohort 
 ## Local browser UI
 
 The localhost homepage and status endpoint returned HTTP 200. A real browser interaction asked about repeated probation and received a Gemini 3.8 Flash answer with working citation links. The source-library dialog loaded the 64 downloaded source references. Desktop/narrow layouts include a message composer; narrow layouts retain new-chat and source-library controls. The suite now has 13 passing tests, including same-origin restrictions, private-file exclusion, API response shape, scope validation and key non-disclosure. JavaScript syntax and Python compilation passed.
+
+## Fast model comparison and greetings
+
+Using the same public-policy prompt, 2.5 Flash-Lite and 2.5 Flash both returned HTTP 404 with a new-user availability restriction. Gemini 3.5 Flash-Lite returned HTTP 200 with valid citations in 1.91 seconds in this single test. It is now the default with minimal thinking. Fast mode does not escalate to larger models. Exact greetings and thanks are handled locally without a model request. All 15 tests pass. These timings are observations, not a latency guarantee.
