@@ -13,6 +13,10 @@
 
 ---
 
+## Try it online
+
+**[Open GIKI Guide](https://giki-student-guide-ahmed.ahmedabubaker137.chatgpt.site)** — public access, with no ChatGPT login required. The hosted Gemini key stays on the server. [Free API options and limits](docs/api-options.md).
+
 ## Why this project exists
 
 Finding an academic rule should not mean searching through hundreds of pages or relying on a screenshot in a group chat. This project collects public GIKI material, preserves its provenance, and helps students ask a question in ordinary English or Roman Urdu.

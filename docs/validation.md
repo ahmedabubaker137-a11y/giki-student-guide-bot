@@ -29,3 +29,7 @@ The localhost homepage and status endpoint returned HTTP 200. A real browser int
 ## Fast model comparison and greetings
 
 Using the same public-policy prompt, 2.5 Flash-Lite and 2.5 Flash both returned HTTP 404 with a new-user availability restriction. Gemini 3.5 Flash-Lite returned HTTP 200 with valid citations in 1.91 seconds in this single test. It is now the default with minimal thinking. Fast mode does not escalate to larger models. Exact greetings and thanks are handled locally without a model request. All 15 tests pass. These timings are observations, not a latency guarantee.
+
+## Public Sites deployment and redesigned UI
+
+The redesigned UI adds a scroll-contained chat workspace, readable Markdown lists and paragraphs, request cancellation, retry/copy controls and searchable source references. The public Sites deployment succeeded. Fresh Python HTTP requests without cookies or identity headers reached the actual homepage and API with HTTP 200, without a login redirect. A greeting returned in 0.17 seconds; a probation-credit query returned in 2.2 seconds with two cited sources. These are single observations, not latency guarantees. Runtime and artifact checks passed alongside the existing 15 Python tests.
